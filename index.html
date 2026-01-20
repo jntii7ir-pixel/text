@@ -1,0 +1,40 @@
+﻿<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>時間割</title>
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>時間割</h1>
+
+    <div class="row">
+      <label for="daySelect">曜日</label>
+      <select id="daySelect">
+        <option value="月">月</option>
+        <option value="火">火</option>
+        <option value="水">水</option>
+        <option value="木">木</option>
+        <option value="金">金</option>
+      </select>
+
+      <button id="todayBtn" type="button">今日</button>
+      <span id="status" class="status"></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2 id="title"></h2>
+      <div id="tableWrap"></div>
+    </section>
+  </main>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/time.js"></script>
+  <script src="./js/ui.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
